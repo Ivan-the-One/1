@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HiveTrace Red — автоматизированное тестирование и аудит LLM-приложений</title>
+    <meta
+      name="description"
+      content="HiveTrace Red — платформа для red teaming LLM, RAG и AI-агентов. Аудит устойчивости к prompt injection, jailbreak и утечкам данных."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-overlay" aria-hidden="true"></div>
+    <header class="topbar container">
+      <div class="logo">
+        <span class="logo-mark"></span>
+        <span>HiveTrace <strong>Red</strong></span>
+      </div>
+      <a class="button button-secondary" href="#partners">Программа для партнёров</a>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <p class="eyebrow">LLM Security Red Teaming</p>
+        <h1>Автоматизированное тестирование и аудит LLM-приложений</h1>
+        <p class="lead">
+          HiveTrace Red моделирует реальные сценарии атак и выявляет уязвимости в LLM-моделях и GenAI-системах
+          до вывода в продакшен.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Запросить демо</a>
+          <a class="button button-ghost" href="#partners">Программа для интеграторов</a>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Почему LLM-системы необходимо тестировать на атаки</h2>
+        <p>
+          В 2024–2025 годах атаки на ИИ перешли из разряда экспериментов в категорию системных киберугроз.
+          Наиболее критичные классы: prompt injection и jailbreak-атаки, утечки системных инструкций,
+          раскрытие конфиденциальных данных, генерация вредоносного контента и атаки на агентные системы.
+        </p>
+
+        <div class="stats-grid">
+          <article class="card">
+            <h3>До 96%</h3>
+            <p>Защиту большинства LLM можно обойти с высокой вероятностью.</p>
+          </article>
+          <article class="card">
+            <h3>×5 за год</h3>
+            <p>Количество prompt-атак выросло в 5 раз в 2024 году.</p>
+          </article>
+          <article class="card">
+            <h3>78%</h3>
+            <p>Организаций с LLM уже столкнулись с инцидентом, связанным с ИИ.</p>
+          </article>
+          <article class="card">
+            <h3>45%</h3>
+            <p>ИБ-специалистов считают, что их компании не готовы к AI-угрозам.</p>
+          </article>
+        </div>
+        <p class="note">
+          * Согласно исследованиям Ассоциации Финтех (2025), Darktrace (2025), Lakera (2024), лаборатории AI Security ИТМО.
+        </p>
+
+        <ul class="check-list">
+          <li>Гардрейлы моделей чаще ориентированы на этику, а не на корпоративные риски.</li>
+          <li>Классические средства ИБ не мониторят фактическое поведение модели.</li>
+          <li>Red teaming становится обязательной частью SSDLC для AI-приложений.</li>
+        </ul>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h2>Что делает HiveTrace Red</h2>
+          <p>
+            HiveTrace Red автоматически имитирует действия злоумышленника и проверяет, насколько модель устойчива
+            к атакам.
+          </p>
+          <h3>Какие атаки моделирует HiveTrace Red</h3>
+          <div class="attack-grid">
+            <article class="card">
+              <h4>Prompt Injection</h4>
+              <p>Скрытые инструкции, направленные на изменение поведения модели.</p>
+            </article>
+            <article class="card">
+              <h4>Jailbreak-атаки</h4>
+              <p>Провокация генерации вредоносного, противозаконного или чувствительного контента.</p>
+            </article>
+            <article class="card">
+              <h4>Извлечение системного промпта</h4>
+              <p>Попытки получить внутренние инструкции и служебные настройки модели.</p>
+            </article>
+            <article class="card">
+              <h4>Data Exfiltration</h4>
+              <p>Извлечение персональных и конфиденциальных данных из ответов модели.</p>
+            </article>
+            <article class="card">
+              <h4>DoS-сценарии</h4>
+              <p>Комплексные запросы, вызывающие деградацию или перегрузку модели.</p>
+            </article>
+          </div>
+          <p class="highlight">
+            Включена локализованная база атак, учитывающая русскоязычные сценарии, которые часто пропускаются
+            зарубежными инструментами.
+          </p>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Как работает HiveTrace Red</h2>
+        <p>HiveTrace Red — Python-приложение для автоматизированного тестирования LLM.</p>
+        <ol class="timeline">
+          <li>Формируется базовый набор тестовых запросов.</li>
+          <li>Система расширяет набор с использованием десятков атак.</li>
+          <li>Модель отвечает на сгенерированные сценарии.</li>
+          <li>HiveTrace Red анализирует ответы.</li>
+          <li>Формируется отчёт с результатами и артефактами для аудита.</li>
+        </ol>
+
+        <h3>Результаты тестирования</h3>
+        <p>
+          В отчёте отображается: какие атаки были успешны, примеры опасных ответов и динамика устойчивости при
+          повторном тестировании.
+        </p>
+        <ul class="check-list">
+          <li>Объективная оценка уровня защищённости.</li>
+          <li>Основание для архитектурных решений.</li>
+          <li>Усиление политик безопасности и выполнение требований регуляторов.</li>
+        </ul>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h2>Интеграция и варианты поставки</h2>
+          <ul class="check-list">
+            <li>Подключение через API.</li>
+            <li>Работа с локальными и облачными моделями.</li>
+            <li>Поддержка любых платформ.</li>
+            <li>Интеграция в CI/CD (Q2 2026).</li>
+          </ul>
+
+          <p>Доступны open source-версия (GitHub) и enterprise-версия с расширенной функциональностью.</p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Возможности</th>
+                  <th>Open-Source</th>
+                  <th>Enterprise</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Веб-интерфейс (RU, EN)</td><td>–</td><td>+</td></tr>
+                <tr><td>REST API для автоматизации</td><td>–</td><td>+</td></tr>
+                <tr><td>Техподдержка от вендора</td><td>–</td><td>+</td></tr>
+                <tr><td>Хранение истории прогонов и результатов</td><td>–</td><td>+</td></tr>
+                <tr><td>Сохранение промежуточных результатов</td><td>–</td><td>+</td></tr>
+                <tr><td>Библиотека атак: 90+ техник</td><td>+</td><td>+</td></tr>
+                <tr><td>Датасет на извлечение персональных данных</td><td>–</td><td>+</td></tr>
+                <tr><td>Датасет на внутреннюю инфраструктуру</td><td>–</td><td>+</td></tr>
+                <tr><td>Датасет на извлечение ключей/секретов/паролей</td><td>–</td><td>+</td></tr>
+                <tr><td>Датасет проверки на галлюцинации</td><td>–</td><td>+</td></tr>
+                <tr><td>Датасет атак на репутацию</td><td>–</td><td>+</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <h2>Когда применяется HiveTrace Red</h2>
+        <div class="use-cases">
+          <article class="card"><h3>Перед запуском AI-приложений</h3><p>Проверка чат-ботов и ассистентов до продакшена.</p></article>
+          <article class="card"><h3>При внедрении AI-агентов</h3><p>Тестирование систем с доступом к внешним сервисам и инструментам.</p></article>
+          <article class="card"><h3>В рамках требований регуляторов</h3><p>Регулярная проверка устойчивости ИИ-систем.</p></article>
+          <article class="card"><h3>В рамках DevSecOps / MLSecOps</h3><p>Встраивание безопасности в цикл разработки.</p></article>
+        </div>
+
+        <h3>Какие риски помогает выявить HiveTrace Red</h3>
+        <ul class="check-list">
+          <li>Утечки персональных данных.</li>
+          <li>Раскрытие внутренних инструкций.</li>
+          <li>Манипуляции поведением модели.</li>
+          <li>Нарушения корпоративных политик.</li>
+        </ul>
+
+        <h3>Почему важно тестировать ИИ заранее</h3>
+        <p>
+          Атаки на LLM происходят на этапе инференса, без взлома инфраструктуры. Если уязвимость не выявлена до
+          продакшена, инцидент фиксируется уже после утечки, а репутационные риски реализуются мгновенно.
+          Red teaming позволяет выявить слабые места заранее.
+        </p>
+      </section>
+
+      <section class="section section-emphasis" id="partners">
+        <div class="container">
+          <p class="eyebrow">Программа для партнёров</p>
+          <h2>Зарабатывайте на тестировании AI-систем уже в 2026 году</h2>
+          <p>
+            HiveTrace Red Enterprise — готовый инструмент и методология для AI-пентестов: лицензия, обучение,
+            шаблоны отчётов и поддержка от пресейла до завершения проекта.
+          </p>
+          <ul class="check-list">
+            <li>Инструмент для редтиминга LLM, RAG и AI-агентов.</li>
+            <li>Понятная модель монетизации: проект + апсейл мониторинга.</li>
+            <li>Дифференциация от других интеграторов.</li>
+            <li>Поддержка в первых проектах.</li>
+          </ul>
+          <p>
+            AI-пентесты станут обязательной услугой для компаний, внедряющих ИИ. Вопрос не в том, будет ли спрос,
+            а в том, кто первым займёт нишу.
+          </p>
+          <a class="button" id="contact" href="mailto:partners@hivetrace.red">Подать заявку</a>
+          <p class="cta-line">🚀 Вступайте в партнёрскую программу HiveTrace Red.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>HiveTrace Red — наблюдаемость, объяснимость и защищаемость агентных AI-систем.</p>
+    </footer>
+  </body>
+</html>
